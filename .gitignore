@@ -159,6 +159,10 @@ ENV/
 env.bak/
 venv.bak/
 
+# data
+kaggle.json
+data/
+
 # Conda environments
 conda-meta/
 
